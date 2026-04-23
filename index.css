@@ -1,0 +1,48 @@
+.navbar-brand:hover{
+    background-color: gray;
+}
+.nav-link:hover{
+    background-color: gray;
+}
+.b1{
+    height: 610px;
+    width: 100%;
+}
+.sp1{
+    background-color: black;
+    padding: 10px;
+}
+.text{
+    font: size 60px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 45%;
+    text-align: center;
+}
+.images{
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.about{
+    margin-left: 20px;
+    margin-top: 30px;
+}
+.btn{
+    background-color: gray;
+}
+.contact{
+    margin-left: 20px;
+    margin-top: 30px;
+}
+#q1{
+    display: block;
+    height: 35px;
+    width: 100%;
+    /* padding: 10px; */
+    box-sizing: border-box;
+}
+s1{
+    background-color: black;
+    color: white;
+}
