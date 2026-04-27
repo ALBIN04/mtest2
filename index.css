@@ -1,48 +1,178 @@
-.navbar-brand:hover{
+@media (max-width: 768px) {
+
+    .text {
+        font-size: 40px;
+    }
+
+    .house {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .map {
+        height: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .a1 {
+        height: 250px;
+    }
+
+    /* was 100px — way too small */
+
+    .text {
+        font-size: 28px;
+    }
+
+    .house {
+        grid-template-columns: 1fr;
+    }
+
+    .map {
+        height: 300px;
+    }
+
+    button.s1 {
+        width: 100%;
+    }
+}
+
+.navbar-brand:hover {
     background-color: gray;
 }
-.nav-link:hover{
+
+.nav-link:hover {
     background-color: gray;
 }
-.b1{
-    height: 610px;
+
+.b1 {
+    height: auto;
+    width: 100%;
+    display: block;
+}
+
+#Br_Architect .b1 {
+    border-left: 25px solid white;
+    border-right: 25px solid white;
+    border-top: none;
+    border-bottom: none;
+}
+
+
+.a1 {
+    position: relative;
     width: 100%;
 }
-.sp1{
-    background-color: black;
-    padding: 10px;
-}
-.text{
-    font: size 60px;
+
+.text {
+    font-size: 60px;
     color: white;
     position: absolute;
     top: 50%;
-    left: 45%;
-    text-align: center;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    /* prevents wrapping mid-word */
 }
-.images{
-    margin-left: 20px;
-    margin-top: 30px;
+
+.sp1 {
+    background-color: black;
+    padding: 10px;
 }
-.about{
-    margin-left: 20px;
-    margin-top: 30px;
+
+
+#Projects {
+    margin-top: 40px;
 }
-.btn{
-    background-color: gray;
+
+#About {
+    margin-top: 40px;
 }
-.contact{
-    margin-left: 20px;
-    margin-top: 30px;
+
+
+.house {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
 }
-#q1{
+
+.ho {
+    position: relative;
+}
+
+.ho img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.ho span {
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+}
+
+
+.btn {
+    width: 100%;
+}
+
+.btn button {
+    width: 100%;
+    border: none;
+}
+
+.btn button:hover {
+    background-color: darkgrey;
+}
+
+
+#q1 {
     display: block;
     height: 35px;
     width: 100%;
-    /* padding: 10px; */
     box-sizing: border-box;
+    margin-bottom: 10px;
 }
-s1{
+
+button.s1 {
     background-color: black;
     color: white;
+    height: 40px;
+    width: auto;
+    min-width: 150px;
+    padding: 0 20px;
 }
+
+.s1:hover {
+    background-color: grey;
+    color: black;
+}
+
+
+.map {
+    display: block;
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+}
+
+
+.f1 {
+    background-color: black;
+    color: white;
+    height: 55px;
+    width: 100%;
+    text-align: center;
+    padding-top: 15px;
+}
+
+.link {
+    color: white;
+}
+
+
